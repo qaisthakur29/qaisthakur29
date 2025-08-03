@@ -1,6 +1,6 @@
 # 💫 About Me:
 
-<h1 align="center">Hi 👋, I'm Qais</h1>
+<h1 align="center">Hi, I'm Qais</h1>
 <h3 align="center">A passionate Data Analyst</h3>
 
 - 🔭 I’m currently working on **Data Analysis**
